@@ -6,6 +6,9 @@ Doctor appointment booking (MongoDB, Express, React, Node).
 - Doctor: appointments, complete or cancel, earnings, fee and availability
 - Admin: stats, add doctors, availability, all appointments
 
+## Planned
+- AI assistant (Gemini) for website guidance and speciality suggestions
+
 ## Run
 Needs Node 20+ and MongoDB (local or Atlas).
 
@@ -22,3 +25,4 @@ Set `VITE_API_URL` to your API address (e.g. https://my-api.onrender.com) before
 
 ## Note
 Payment is a demo: no money moves. Sample doctor accounts are for local testing only.
+
